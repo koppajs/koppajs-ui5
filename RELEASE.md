@@ -58,7 +58,7 @@ Before cutting a release, ensure all of the following are true:
 
 Tooling expectations for local verification:
 
-- Node.js 22 or newer
+- Node.js 22.13.0+ (22.x) or 24.x for repository tooling
 - pnpm 10.24.0 or newer
 
 Maintainer default:
@@ -71,6 +71,9 @@ The release workflow requires:
 - the default `GITHUB_TOKEN` for GitHub Release creation
 
 ## Local Validation Before Branching
+
+Browser validation and release jobs use `ubuntu-24.04` because Playwright
+1.58.2 cannot install Chromium dependencies on Ubuntu 26.04.
 
 Before creating the release branch, validate the exact release candidate
 locally.

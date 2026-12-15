@@ -4,6 +4,9 @@ This directory captures the repository's practical quality gates.
 
 ## Verification Matrix
 
+Browser validation and release jobs use `ubuntu-24.04` because Playwright
+1.58.2 cannot install Chromium dependencies on Ubuntu 26.04.
+
 - Script-based checks remain the authoritative local quality gate.
 - `.github/workflows/ci.yml` runs `pnpm run check` on Node 22 and 24, then runs
   `pnpm run test:e2e` on the same matrix.

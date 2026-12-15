@@ -130,7 +130,7 @@ The adapter currently supports these official UI5 packages:
 
 Local repository requirements:
 
-- Node.js >= 22
+- Node.js 22.13.0+ (22.x) or 24.x for repository tooling; package runtime remains Node.js >= 22
 - pnpm >= 10.24.0
 
 Maintainer default:
