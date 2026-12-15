@@ -58,7 +58,7 @@ Before cutting a release, ensure all of the following are true:
 
 Tooling expectations for local verification:
 
-- Node.js 22 or newer
+- Node.js 22.13.0+ (22.x) or 24.x for repository tooling
 - pnpm 10.24.0 or newer
 
 Maintainer default:
