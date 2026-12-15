@@ -16,6 +16,13 @@ This section tracks changes merged after the latest tag.
 
 ---
 
+## [0.1.2] - 2026-12-15
+
+- Validate the adapter with Core 3.1.0 and Vite plugin 2.0.1 without narrowing the Core peer range.
+- Pin browser validation and release jobs to Ubuntu 24.04 for Playwright 1.58.2.
+
+---
+
 ## [0.1.1] - 2026-03-27
 
 - raised the repository minimum to Node.js >= 22, added `.nvmrc` for the maintainer default on Node 22, aligned `test:ci` with coverage, and expanded CI validation to Node 22 and 24

@@ -72,6 +72,9 @@ The release workflow requires:
 
 ## Local Validation Before Branching
 
+Browser validation and release jobs use `ubuntu-24.04` because Playwright
+1.58.2 cannot install Chromium dependencies on Ubuntu 26.04.
+
 Before creating the release branch, validate the exact release candidate
 locally.
 
